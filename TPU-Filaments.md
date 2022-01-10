@@ -11,4 +11,4 @@ I simply don't have the time to do it for the AD4 as I have both my Creator 3 & 
 
 Rickard comments:
 > I aim to try settings with help of David Aussie
-(See this FB Post)[https://www.facebook.com/photo/?fbid=10165618206425425&set=pcb.1588544191511957&__cft__[0]=AZXUjliuQytz26Ff1cAs76on4t0FxvkFhQTMg5-uMx8HmCWFQ4t7YfqoJJySSKQxCE6PVBP9u-zK7W4-bTIS_yI5YxGwnfgNy_WQNUKFH6NkcrNk56ycjN20hbquh1DXhj5pTGxAh4MM_HrVBKDrT0gX&__tn__=*bH-R]
+[See this FB Post]([https://www.facebook.com/photo/?fbid=10165618206425425&set=pcb.1588544191511957&__cft__[0]=AZXUjliuQytz26Ff1cAs76on4t0FxvkFhQTMg5-uMx8HmCWFQ4t7YfqoJJySSKQxCE6PVBP9u-zK7W4-bTIS_yI5YxGwnfgNy_WQNUKFH6NkcrNk56ycjN20hbquh1DXhj5pTGxAh4MM_HrVBKDrT0gX&__tn__=*bH-R])
